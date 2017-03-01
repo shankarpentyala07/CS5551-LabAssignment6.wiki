@@ -11,7 +11,10 @@ Welcome to the CS5551-LabAssignment6 wiki!
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment6/blob/master/WearAssignment/Documentation/SearchEntered.JPG)
 
 -Image Displayed Successfully
+
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment6/blob/master/WearAssignment/Documentation/ImageDisplayed.JPG)
+
+
 
 2.Google Card Board Application
 
