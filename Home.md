@@ -1,6 +1,6 @@
 Welcome to the CS5551-LabAssignment6 wiki!
 
-1.Wear Application - Enter the search Query and tap on the click me button the corresponding image related to search is displayed.
+1.Wear Application - Enter the search Query and tap on the click me button, the corresponding image related to search is displayed.
 
 -Initial Screen 
 
