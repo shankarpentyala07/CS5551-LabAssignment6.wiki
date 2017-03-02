@@ -42,6 +42,11 @@ Screenshot 3
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment6/blob/master/GoogleCardBoardFeature/Documentation/Image3.jpg)
 
 
+ScreenShot 4
+
+![](https://github.com/shankarpentyala07/CS5551-LabAssignment6/blob/master/GoogleCardBoardFeature/Documentation/image4.jpg)
+
+
 Wire Frame:
 
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment6/blob/master/GoogleCardBoardFeature/Documentation/Wireframe.png)
