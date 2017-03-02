@@ -24,7 +24,8 @@ Welcome to the CS5551-LabAssignment6 wiki!
 
 
 
-2.Google Card Board Application
+2.Google Card Board Application - This application loads the 360 degree video with the spatial effects feature added.
+
 
 Screenshot 1
 
